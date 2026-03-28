@@ -51,6 +51,28 @@ media_optimizer.exe -src "D:\Video" -pv 1 -vpx 1080 -vm 2 -vb 15M -off 1
 Замена оригиналов (без суффикса) с удалением исходников:
 media_optimizer.exe -src "C:\Images" -s "" -del 1
 
+Дополнительные форматы (CLI):
+-ext_ffmpeg / -ef 'ext1,ext2' : произвольные форматы фото для FFmpeg (напр. bmp,ico)
+-ext_magick / -em 'ext1,ext2' : произвольные форматы фото для ImageMagick (напр. cr2,dng)
+-ext_video / -ev 'ext1,ext2' : произвольные видео форматы (напр. flv,rmvb)
+
+ПРИМЕРЫ ЗАПУСКА:
+
+1) Базовое сжатие фото и видео с сохранением в подпапку:
+mediaoptimizer.exe -src 'D:\Media' -pv 1 -pp 1
+
+2) Только конвертация RAW фото через ImageMagick с удалением оригиналов:
+mediaoptimizer.exe -src 'C:\Photo' -pv -1 -co -1 -em 'dng,cr2' -del 1
+
+3) Максимальное сжатие видео H.265 с битрейтом 5M и пропуском фото:
+mediaoptimizer.exe -src 'E:\Vid' -pp -1 -co -1 -pv 1 -vm 2 -vb '5M'
+
+4) Безопасная замена видео на месте (без суффикса, с удалением исходников):
+mediaoptimizer.exe -src 'D:\Archive' -pv 1 -pp -1 -co -1 -s '' -del 1
+
+5) Конвертация кастомных форматов видео (FLV, RMVB) в современный MP4:
+mediaoptimizer.exe -src 'D:\OldVideos' -ev 'flv,rmvb' -pv 1
+
 ---
 
 ## Технические требования
@@ -60,3 +82,5 @@ media_optimizer.exe -src "C:\Images" -s "" -del 1
 * Зависимости: ffmpeg.exe и magick.exe в подпапке /bin/ (загружаются автоматически при необходимости).
 
 Для получения подробной справки по всем функциям нажмите кнопку Help в главном меню программы.
+
+![Скриншот](https://github.com/micha1l-31337/media-optimizer-gui/blob/main/Media-Optimizer-Gui-2-1.jpg)
