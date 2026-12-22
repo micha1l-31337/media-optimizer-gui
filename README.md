@@ -83,5 +83,7 @@ mediaoptimizer.exe -src 'D:\OldVideos' -ev 'flv,rmvb' -pv 1
 
 Для получения подробной справки по всем функциям нажмите кнопку Help в главном меню программы.
 
+## Скачать в разделе [Releases](https://github.com/micha1l-31337/media-optimizer-gui/releases)
+
 <img width="2688" height="1512" alt="1797976553650_resized" src="https://github.com/user-attachments/assets/7c727ee3-e972-4e4c-957d-584721eae9ee" />
 
